@@ -1,7 +1,15 @@
 {
-  "versionCode": 33,
-  "versionName": "4.1.1",
+  "versionCode": 34,
+  "versionName": "4.1.2",
   "apkUrl": "https://github.com/zamanekrem1-afk/PrimeChess-Updates/releases/latest/download/PrimeChess.apk",
-  "releaseNotes": "Optimizasyon, Kasma Donma İyileştirmeleri, Süreli Mod ve Birkaç Şey Daha..."
+  "apkSizeBytes": 172365840,
+  "deltaPatches": {
+    "33": {
+      "url": "https://github.com/zamanekrem1-afk/PrimeChess-Updates/releases/download/v4.1.2/PrimeChess-33-to-34.bsdiff",
+      "sizeBytes": 4158961,
+      "baseSha256": "1824c1a72109c06532598be9b8576b53e550dbad4fe682c15b2a501d80380298",
+      "targetSha256": "74ca5069ba7eef186be0185d22ab22687b7c3270e98575f883ce5729cf41e173"
+    }
+  },
+  "releaseNotes": "Analiz Sistemi İyileştirmesi, Optimizasyon ve SATRANÇ KEYFİ"
 }
-
